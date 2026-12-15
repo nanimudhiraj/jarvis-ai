@@ -31,9 +31,7 @@ function startJarvis() {
     response = "Always happy to help, sir.";
   }
   else {
-    response = "I am still learning this command, sir.";
-  }
-
+    response = "I am still learning this command, document.getElementById("response").innerText = response;
   document.getElementById("command").value = "";
   speak(response);
 }
