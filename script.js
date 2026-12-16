@@ -42,8 +42,10 @@ function startJarvis() {
         speech.rate = 1;
 
         window.speechSynthesis.speak(speech);
-    }
 }
+}
+
+function startListening() {
 
 function startListening() {
     const SpeechRecognition =
